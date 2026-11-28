@@ -1,0 +1,11 @@
+SIG|e88deb41-376
+CFG|40|0.2|30|2
+DRONE|1|Falcon|100|2|120|Clock Tower Hub (Ghanta Ghar)|1
+DRONE|2|Hawk|90|2.5|150|Clock Tower Hub (Ghanta Ghar)|1
+DRONE|3|Sparrow|60|1.8|90|Jakhan|1
+DRONE|4|Eagle|100|3|150|Raipur|1
+DRONE|5|Swift|30|2.2|120|Ballupur|1
+DRONE|6|Raven|100|2|120|Clock Tower Hub (Ghanta Ghar)|0
+EVT|2|ON|6
+EVT|2|OFF|6
+REQ|1|Aman|Medicines|Paltan Bazaar General Store|Rajpur|5|32.602

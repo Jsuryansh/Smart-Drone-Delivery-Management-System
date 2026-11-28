@@ -1,0 +1,123 @@
+===============================================
+ SMART DRONE DELIVERY MANAGEMENT SYSTEM
+ PHASE 4 - DEHRADUN AUTOMATED SIMULATION
+ (simulated data only: no GPS, weather or real hardware)
+===============================================
+
+========== DEHRADUN MAP (54 places, 111 routes) ==========
+[0] Clock Tower Hub (Ghanta Ghar) <HUB> -> Prem Nagar (6.63 km, risk 6, 70.00 m, RESTRICTED) | Clement Town (9.04 km, risk 6, 80.00 m, RESTRICTED) | Jolly Grant Airport Zone (23.13 km, risk 9, 130.00 m, RESTRICTED) | Paltan Bazaar General Store (0.34 km, risk 2, 55.00 m, OPEN) | Astley Hall Bakery (0.68 km, risk 1, 55.00 m, OPEN) | Karanpur Pharmacy (0.95 km, risk 2, 60.00 m, OPEN) | Dalanwala Sweet Shop (1.47 km, risk 1, 60.00 m, OPEN) | Dalanwala (1.88 km, risk 1, 60.00 m, OPEN) | Race Course (1.56 km, risk 1, 60.00 m, OPEN)
+[1] Paltan Bazaar General Store <STORE> -> Clock Tower Hub (Ghanta Ghar) (0.34 km, risk 2, 55.00 m, OPEN) | Doon Hospital Pharmacy (0.67 km, risk 2, 55.00 m, OPEN) | Karanpur (0.82 km, risk 2, 60.00 m, OPEN) | Astley Hall Bakery (1.02 km, risk 2, 55.00 m, OPEN) | Karanpur Pharmacy (0.84 km, risk 2, 60.00 m, OPEN) | Race Course (1.61 km, risk 2, 60.00 m, OPEN)
+[2] Astley Hall Bakery <STORE> -> Clock Tower Hub (Ghanta Ghar) (0.68 km, risk 1, 55.00 m, OPEN) | Dalanwala Sweet Shop (0.81 km, risk 1, 60.00 m, OPEN) | Paltan Bazaar General Store (1.02 km, risk 2, 55.00 m, OPEN) | Dalanwala (1.30 km, risk 1, 60.00 m, OPEN)
+[3] Rajpur Road Medical Store <MEDICAL> -> Max Hospital Pharmacy (1.09 km, risk 2, 65.00 m, OPEN) | Mussoorie Diversion (1.57 km, risk 2, 70.00 m, OPEN) | Dalanwala Sweet Shop (1.95 km, risk 2, 60.00 m, OPEN)
+[4] Doon Hospital Pharmacy <HOSPITAL> -> Paltan Bazaar General Store (0.67 km, risk 2, 55.00 m, OPEN) | Karanpur (0.75 km, risk 2, 60.00 m, OPEN) | Patel Nagar (0.79 km, risk 2, 60.00 m, OPEN) | Patel Nagar Grocery Store (1.54 km, risk 2, 60.00 m, OPEN)
+[5] Max Hospital Pharmacy <HOSPITAL> -> Rajpur Road Medical Store (1.09 km, risk 2, 65.00 m, OPEN) | Mussoorie Diversion (0.89 km, risk 2, 70.00 m, OPEN) | Jakhan Fresh Mart (2.37 km, risk 2, 85.00 m, OPEN) | Jakhan (2.59 km, risk 2, 85.00 m, OPEN)
+[6] Clement Town Kirana Store <STORE> -> Clement Town (0.73 km, risk 1, 70.00 m, OPEN) | ISBT Chemist (2.67 km, risk 2, 70.00 m, OPEN) | Mothrowala (3.84 km, risk 1, 70.00 m, OPEN)
+[7] ISBT Chemist <MEDICAL> -> Clement Town Kirana Store (2.67 km, risk 2, 70.00 m, OPEN) | Ajabpur (1.88 km, risk 2, 65.00 m, OPEN) | Majra (2.30 km, risk 2, 65.00 m, OPEN) | Clement Town (3.33 km, risk 2, 70.00 m, OPEN)
+[8] Ballupur Chowk Medical Store <MEDICAL> -> Ballupur (0.53 km, risk 2, 65.00 m, OPEN) | Vasant Vihar (0.96 km, risk 2, 65.00 m, OPEN) | Vasant Vihar Medical Store (1.10 km, risk 2, 65.00 m, OPEN) | Chakrata Road Medical Store (1.55 km, risk 2, 70.00 m, OPEN)
+[9] Prem Nagar Bazaar Store <STORE> -> Prem Nagar (0.67 km, risk 2, 70.00 m, OPEN) | Chakrata Road (1.89 km, risk 2, 70.00 m, OPEN) | Chakrata Road Medical Store (2.06 km, risk 2, 70.00 m, OPEN)
+[10] Dalanwala Sweet Shop <STORE> -> Astley Hall Bakery (0.81 km, risk 1, 60.00 m, OPEN) | Rajpur Road Medical Store (1.95 km, risk 2, 60.00 m, OPEN) | Dalanwala (0.61 km, risk 1, 60.00 m, OPEN) | Clock Tower Hub (Ghanta Ghar) (1.47 km, risk 1, 60.00 m, OPEN) | Raipur Road Dairy and Kirana (4.82 km, risk 2, 80.00 m, OPEN)
+[11] Karanpur Pharmacy <MEDICAL> -> Clock Tower Hub (Ghanta Ghar) (0.95 km, risk 2, 60.00 m, OPEN) | Karanpur (0.52 km, risk 2, 60.00 m, OPEN) | Paltan Bazaar General Store (0.84 km, risk 2, 60.00 m, OPEN) | Nehru Colony Stationery Shop (1.12 km, risk 2, 60.00 m, OPEN)
+[12] Patel Nagar Grocery Store <STORE> -> Patel Nagar (0.80 km, risk 1, 60.00 m, OPEN) | Dharampur (1.43 km, risk 2, 65.00 m, OPEN) | Doon Hospital Pharmacy (1.54 km, risk 2, 60.00 m, OPEN) | Majra (1.80 km, risk 2, 65.00 m, OPEN) | Ajabpur (2.08 km, risk 1, 65.00 m, OPEN)
+[13] Vasant Vihar Medical Store <MEDICAL> -> Ballupur Chowk Medical Store (1.10 km, risk 2, 65.00 m, OPEN) | Vasant Vihar (0.52 km, risk 1, 65.00 m, OPEN) | Nehru Colony Stationery Shop (0.74 km, risk 1, 65.00 m, OPEN) | Nehru Colony (0.91 km, risk 1, 65.00 m, OPEN)
+[14] Jakhan Fresh Mart <STORE> -> Max Hospital Pharmacy (2.37 km, risk 2, 85.00 m, OPEN) | Jakhan (0.38 km, risk 2, 85.00 m, OPEN) | Mussoorie Diversion (1.80 km, risk 2, 85.00 m, OPEN) | Sahastradhara Road Chemist (3.59 km, risk 1, 90.00 m, OPEN) | Rajpur (3.83 km, risk 2, 105.00 m, OPEN)
+[15] Raipur Road Dairy and Kirana <STORE> -> Raipur (0.95 km, risk 1, 80.00 m, OPEN) | Dalanwala (4.28 km, risk 2, 80.00 m, OPEN) | Dalanwala Sweet Shop (4.82 km, risk 2, 80.00 m, OPEN)
+[16] Sahastradhara Road Chemist <MEDICAL> -> Jakhan Fresh Mart (3.59 km, risk 1, 90.00 m, OPEN) | Jakhan (3.92 km, risk 2, 90.00 m, OPEN) | Sahastradhara (4.27 km, risk 3, 125.00 m, OPEN) | Maldevta (9.60 km, risk 4, 140.00 m, OPEN)
+[17] Mothrowala Kirana Store <STORE> -> Mothrowala (0.59 km, risk 1, 70.00 m, OPEN) | Rispana (2.05 km, risk 2, 70.00 m, OPEN) | Harrawala Hardware Store (2.41 km, risk 1, 70.00 m, OPEN) | Harrawala (3.16 km, risk 1, 70.00 m, OPEN)
+[18] Harrawala Hardware Store <STORE> -> Mothrowala Kirana Store (2.41 km, risk 1, 70.00 m, OPEN) | Harrawala (1.02 km, risk 1, 70.00 m, OPEN) | Rispana Electronics Shop (2.43 km, risk 2, 70.00 m, OPEN) | Doiwala Medical Store (14.52 km, risk 3, 85.00 m, OPEN) | Mothrowala (2.99 km, risk 1, 70.00 m, OPEN) | Doiwala (14.76 km, risk 3, 85.00 m, OPEN)
+[19] Selaqui Industrial Supply Store <STORE> -> Selaqui (0.79 km, risk 2, 75.00 m, OPEN) | Prem Nagar (10.57 km, risk 3, 75.00 m, OPEN) | Bidholi (10.69 km, risk 3, 75.00 m, OPEN)
+[20] Doiwala Medical Store <MEDICAL> -> Doiwala (0.44 km, risk 1, 85.00 m, OPEN) | Harrawala (13.67 km, risk 3, 85.00 m, OPEN) | Harrawala Hardware Store (14.52 km, risk 3, 85.00 m, OPEN)
+[21] Kaulagarh Road Pharmacy <MEDICAL> -> Kaulagarh (0.55 km, risk 2, 65.00 m, OPEN) | Nehru Colony (1.17 km, risk 2, 65.00 m, OPEN) | Nehru Colony Stationery Shop (1.51 km, risk 2, 65.00 m, OPEN)
+[22] Rispana Electronics Shop <STORE> -> Harrawala Hardware Store (2.43 km, risk 2, 70.00 m, OPEN) | Rispana (0.71 km, risk 2, 65.00 m, OPEN) | Race Course (1.60 km, risk 2, 65.00 m, OPEN) | Harrawala (3.43 km, risk 2, 70.00 m, OPEN)
+[23] Chakrata Road Medical Store <MEDICAL> -> Prem Nagar Bazaar Store (2.06 km, risk 2, 70.00 m, OPEN) | Chakrata Road (0.51 km, risk 2, 70.00 m, OPEN) | Ballupur (1.01 km, risk 2, 70.00 m, OPEN) | Ballupur Chowk Medical Store (1.55 km, risk 2, 70.00 m, OPEN) | Bidholi Campus Store (10.32 km, risk 3, 75.00 m, OPEN) | Prem Nagar (2.73 km, risk 2, 70.00 m, OPEN) | Bidholi (10.14 km, risk 3, 75.00 m, OPEN)
+[24] Nehru Colony Stationery Shop <STORE> -> Vasant Vihar Medical Store (0.74 km, risk 1, 65.00 m, OPEN) | Kaulagarh Road Pharmacy (1.51 km, risk 2, 65.00 m, OPEN) | Nehru Colony (0.89 km, risk 1, 60.00 m, OPEN) | Vasant Vihar (1.09 km, risk 1, 65.00 m, OPEN) | Kaulagarh (1.79 km, risk 1, 65.00 m, OPEN) | Karanpur Pharmacy (1.12 km, risk 2, 60.00 m, OPEN)
+[25] Bidholi Campus Store <STORE> -> Bidholi (0.46 km, risk 1, 75.00 m, OPEN) | Chakrata Road (9.93 km, risk 3, 75.00 m, OPEN) | Chakrata Road Medical Store (10.32 km, risk 3, 75.00 m, OPEN)
+[26] Rajpur <AREA> -> Jakhan (3.67 km, risk 3, 105.00 m, OPEN) | Jakhan Fresh Mart (3.83 km, risk 2, 105.00 m, OPEN) | Sahastradhara (4.45 km, risk 4, 125.00 m, OPEN) | Maldevta (6.94 km, risk 4, 140.00 m, OPEN)
+[27] Jakhan <AREA> -> Jakhan Fresh Mart (0.38 km, risk 2, 85.00 m, OPEN) | Sahastradhara Road Chemist (3.92 km, risk 2, 90.00 m, OPEN) | Rajpur (3.67 km, risk 3, 105.00 m, OPEN) | Mussoorie Diversion (1.92 km, risk 2, 85.00 m, OPEN) | Max Hospital Pharmacy (2.59 km, risk 2, 85.00 m, OPEN)
+[28] Dalanwala <AREA> -> Dalanwala Sweet Shop (0.61 km, risk 1, 60.00 m, OPEN) | Raipur Road Dairy and Kirana (4.28 km, risk 2, 80.00 m, OPEN) | Astley Hall Bakery (1.30 km, risk 1, 60.00 m, OPEN) | Clock Tower Hub (Ghanta Ghar) (1.88 km, risk 1, 60.00 m, OPEN) | Raipur (4.89 km, risk 2, 80.00 m, OPEN)
+[29] Race Course <AREA> -> Rispana Electronics Shop (1.60 km, risk 2, 65.00 m, OPEN) | Clock Tower Hub (Ghanta Ghar) (1.56 km, risk 1, 60.00 m, OPEN) | Paltan Bazaar General Store (1.61 km, risk 2, 60.00 m, OPEN) | Rispana (2.20 km, risk 2, 65.00 m, OPEN)
+[30] Patel Nagar <AREA> -> Doon Hospital Pharmacy (0.79 km, risk 2, 60.00 m, OPEN) | Patel Nagar Grocery Store (0.80 km, risk 1, 60.00 m, OPEN) | Karanpur (1.08 km, risk 2, 60.00 m, OPEN) | Dharampur (1.93 km, risk 2, 65.00 m, OPEN)
+[31] Vasant Vihar <AREA> -> Ballupur Chowk Medical Store (0.96 km, risk 2, 65.00 m, OPEN) | Vasant Vihar Medical Store (0.52 km, risk 1, 65.00 m, OPEN) | Nehru Colony Stationery Shop (1.09 km, risk 1, 65.00 m, OPEN) | Ballupur (1.49 km, risk 2, 65.00 m, OPEN)
+[32] Ballupur <AREA> -> Ballupur Chowk Medical Store (0.53 km, risk 2, 65.00 m, OPEN) | Chakrata Road Medical Store (1.01 km, risk 2, 70.00 m, OPEN) | Vasant Vihar (1.49 km, risk 2, 65.00 m, OPEN) | Chakrata Road (1.52 km, risk 2, 70.00 m, OPEN)
+[33] Karanpur <AREA> -> Paltan Bazaar General Store (0.82 km, risk 2, 60.00 m, OPEN) | Doon Hospital Pharmacy (0.75 km, risk 2, 60.00 m, OPEN) | Karanpur Pharmacy (0.52 km, risk 2, 60.00 m, OPEN) | Patel Nagar (1.08 km, risk 2, 60.00 m, OPEN)
+[34] Prem Nagar <AREA> -> Clock Tower Hub (Ghanta Ghar) (6.63 km, risk 6, 70.00 m, RESTRICTED) | Prem Nagar Bazaar Store (0.67 km, risk 2, 70.00 m, OPEN) | Selaqui Industrial Supply Store (10.57 km, risk 3, 75.00 m, OPEN) | Chakrata Road (2.55 km, risk 2, 70.00 m, OPEN) | Chakrata Road Medical Store (2.73 km, risk 2, 70.00 m, OPEN) | Selaqui (11.35 km, risk 3, 75.00 m, OPEN)
+[35] Clement Town <AREA> -> Clock Tower Hub (Ghanta Ghar) (9.04 km, risk 6, 80.00 m, RESTRICTED) | Clement Town Kirana Store (0.73 km, risk 1, 70.00 m, OPEN) | ISBT Chemist (3.33 km, risk 2, 70.00 m, OPEN) | Mothrowala (4.46 km, risk 2, 70.00 m, OPEN)
+[36] Majra <AREA> -> ISBT Chemist (2.30 km, risk 2, 65.00 m, OPEN) | Dharampur (1.54 km, risk 2, 65.00 m, OPEN) | Ajabpur (1.67 km, risk 2, 65.00 m, OPEN) | Patel Nagar Grocery Store (1.80 km, risk 2, 65.00 m, OPEN)
+[37] Mothrowala <AREA> -> Clement Town Kirana Store (3.84 km, risk 1, 70.00 m, OPEN) | Mothrowala Kirana Store (0.59 km, risk 1, 70.00 m, OPEN) | Clement Town (4.46 km, risk 2, 70.00 m, OPEN) | Rispana (2.43 km, risk 2, 70.00 m, OPEN) | Harrawala Hardware Store (2.99 km, risk 1, 70.00 m, OPEN)
+[38] Harrawala <AREA> -> Harrawala Hardware Store (1.02 km, risk 1, 70.00 m, OPEN) | Doiwala Medical Store (13.67 km, risk 3, 85.00 m, OPEN) | Mothrowala Kirana Store (3.16 km, risk 1, 70.00 m, OPEN) | Rispana Electronics Shop (3.43 km, risk 2, 70.00 m, OPEN) | Raipur (4.60 km, risk 2, 80.00 m, OPEN) | Doiwala (13.93 km, risk 3, 85.00 m, OPEN)
+[39] Raipur <AREA> -> Raipur Road Dairy and Kirana (0.95 km, risk 1, 80.00 m, OPEN) | Harrawala (4.60 km, risk 2, 80.00 m, OPEN) | Dalanwala (4.89 km, risk 2, 80.00 m, OPEN)
+[40] Sahastradhara <AREA> -> Sahastradhara Road Chemist (4.27 km, risk 3, 125.00 m, OPEN) | Rajpur (4.45 km, risk 4, 125.00 m, OPEN) | Maldevta (5.51 km, risk 4, 140.00 m, OPEN)
+[41] Mussoorie Diversion <AREA> -> Rajpur Road Medical Store (1.57 km, risk 2, 70.00 m, OPEN) | Max Hospital Pharmacy (0.89 km, risk 2, 70.00 m, OPEN) | Jakhan Fresh Mart (1.80 km, risk 2, 85.00 m, OPEN) | Jakhan (1.92 km, risk 2, 85.00 m, OPEN)
+[42] Bidholi <AREA> -> Selaqui Industrial Supply Store (10.69 km, risk 3, 75.00 m, OPEN) | Bidholi Campus Store (0.46 km, risk 1, 75.00 m, OPEN) | Chakrata Road (9.74 km, risk 3, 75.00 m, OPEN) | Chakrata Road Medical Store (10.14 km, risk 3, 75.00 m, OPEN) | Selaqui (11.05 km, risk 3, 75.00 m, OPEN)
+[43] Selaqui <AREA> -> Selaqui Industrial Supply Store (0.79 km, risk 2, 75.00 m, OPEN) | Bidholi (11.05 km, risk 3, 75.00 m, OPEN) | Prem Nagar (11.35 km, risk 3, 75.00 m, OPEN)
+[44] Doiwala <AREA> -> Jolly Grant Airport Zone (6.90 km, risk 8, 120.00 m, RESTRICTED) | Doiwala Medical Store (0.44 km, risk 1, 85.00 m, OPEN) | Harrawala (13.93 km, risk 3, 85.00 m, OPEN) | Harrawala Hardware Store (14.76 km, risk 3, 85.00 m, OPEN)
+[45] Maldevta <AREA> -> Sahastradhara (5.51 km, risk 4, 140.00 m, OPEN) | Rajpur (6.94 km, risk 4, 140.00 m, OPEN) | Sahastradhara Road Chemist (9.60 km, risk 4, 140.00 m, OPEN)
+[46] Kaulagarh <AREA> -> Kaulagarh Road Pharmacy (0.55 km, risk 2, 65.00 m, OPEN) | Nehru Colony (1.17 km, risk 1, 65.00 m, OPEN) | Nehru Colony Stationery Shop (1.79 km, risk 1, 65.00 m, OPEN)
+[47] Nehru Colony <AREA> -> Vasant Vihar Medical Store (0.91 km, risk 1, 65.00 m, OPEN) | Kaulagarh Road Pharmacy (1.17 km, risk 2, 65.00 m, OPEN) | Nehru Colony Stationery Shop (0.89 km, risk 1, 60.00 m, OPEN) | Kaulagarh (1.17 km, risk 1, 65.00 m, OPEN)
+[48] Chakrata Road <AREA> -> Prem Nagar Bazaar Store (1.89 km, risk 2, 70.00 m, OPEN) | Chakrata Road Medical Store (0.51 km, risk 2, 70.00 m, OPEN) | Bidholi Campus Store (9.93 km, risk 3, 75.00 m, OPEN) | Prem Nagar (2.55 km, risk 2, 70.00 m, OPEN) | Bidholi (9.74 km, risk 3, 75.00 m, OPEN) | Ballupur (1.52 km, risk 2, 70.00 m, OPEN)
+[49] Rispana <AREA> -> Mothrowala Kirana Store (2.05 km, risk 2, 70.00 m, OPEN) | Rispana Electronics Shop (0.71 km, risk 2, 65.00 m, OPEN) | Mothrowala (2.43 km, risk 2, 70.00 m, OPEN) | Race Course (2.20 km, risk 2, 65.00 m, OPEN)
+[50] Ajabpur <AREA> -> ISBT Chemist (1.88 km, risk 2, 65.00 m, OPEN) | Majra (1.67 km, risk 2, 65.00 m, OPEN) | Patel Nagar Grocery Store (2.08 km, risk 1, 65.00 m, OPEN)
+[51] Dharampur <AREA> -> Patel Nagar Grocery Store (1.43 km, risk 2, 65.00 m, OPEN) | Majra (1.54 km, risk 2, 65.00 m, OPEN) | Patel Nagar (1.93 km, risk 2, 65.00 m, OPEN)
+[52] Jolly Grant Airport Zone <NOFLY> -> Doiwala (6.90 km, risk 8, 120.00 m, RESTRICTED) | Clock Tower Hub (Ghanta Ghar) (23.13 km, risk 9, 130.00 m, RESTRICTED)
+[53] Asarodi Forest Edge <ISOLATED> -> No connected routes
+WEB MODE: using web_input.txt (drones, settings and requests from the web pages)
+
+========== INITIAL DRONE STATUS ==========
+ID   Name      Battery   Max alt.    Energy/km   Location                          Status
+1    Falcon    100.00%   120 m       2.00%       Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+2    Hawk      90.00%    150 m       2.50%       Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+3    Sparrow   60.00%    90 m        1.80%       Jakhan                            AVAILABLE
+4    Eagle     100.00%   150 m       3.00%       Raipur                            AVAILABLE
+5    Swift     30.00%    120 m       2.20%       Ballupur                          AVAILABLE
+6    Raven     100.00%   120 m       2.00%       Clock Tower Hub (Ghanta Ghar)     UNAVAILABLE
+
+========== GENERATED DELIVERY REQUESTS (1) ==========
+Priority scale: 5 = emergency ... 1 = routine
+ID  Customer         Pickup (shop)                    Destination             Pri  Wait
+1   Aman             Paltan Bazaar General Store      Rajpur                  5    0 min
+
+========== WEB-SYNCED PROCESSING (1 requests from the user page) ==========
+
+Request 1 | Aman | Medicines | Paltan Bazaar General Store -> Rajpur
+  Drone Falcon: feasible, score 56.55
+  Drone Hawk: feasible, score 65.03
+  Drone Sparrow: no permitted route
+  Drone Eagle: battery too low
+  Drone Swift: battery too low
+  Drone Raven: disabled.
+  SELECTED: Falcon (available now) | delivery in 19.9 min | 21.92 km round trip
+  [DRONE ENABLED] Raven
+  [DRONE DISABLED] Raven
+
+========== FINAL DRONE STATUS ==========
+ID   Name      Battery   Max alt.    Energy/km   Location                          Status
+1    Falcon    100.00%   120 m       2.00%       Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+2    Hawk      90.00%    150 m       2.50%       Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+3    Sparrow   60.00%    90 m        1.80%       Jakhan                            AVAILABLE
+4    Eagle     100.00%   150 m       3.00%       Raipur                            AVAILABLE
+5    Swift     30.00%    120 m       2.20%       Ballupur                          AVAILABLE
+6    Raven     100.00%   120 m       2.00%       Clock Tower Hub (Ghanta Ghar)     UNAVAILABLE
+
+========== FINAL PERFORMANCE REPORT ==========
+Total requests generated : 1
+Successful deliveries    : 1
+Failed deliveries        : 0
+Total distance travelled : 21.92 km
+Total energy consumed    : 43.83% (battery points)
+Delivery success rate    : 100.00%
+Average distance/delivery: 21.92 km
+
+Drone-wise summary
+ID   Name      Deliveries  Distance(km)  Energy used   Final battery Location                          Availability
+1    Falcon    1           21.92         43.83%        100.00%       Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+2    Hawk      0           0.00          0.00%         90.00%        Clock Tower Hub (Ghanta Ghar)     AVAILABLE
+3    Sparrow   0           0.00          0.00%         60.00%        Jakhan                            AVAILABLE
+4    Eagle     0           0.00          0.00%         100.00%       Raipur                            AVAILABLE
+5    Swift     0           0.00          0.00%         30.00%        Ballupur                          AVAILABLE
+6    Raven     0           0.00          0.00%         100.00%       Clock Tower Hub (Ghanta Ghar)     UNAVAILABLE
+
+Integrity check: every request processed exactly once -> PASS
+Integrity check: drone delivery counts match successes   -> PASS
+
+Delivery history saved to delivery_history.csv.
+3D replay data saved to simulation_replay.json.
+Simulation completed.

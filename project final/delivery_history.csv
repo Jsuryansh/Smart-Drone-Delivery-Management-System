@@ -1,0 +1,2 @@
+RequestID,Customer,DroneID,Pickup,Destination,Item,Priority,DistanceKM,EnergyPercent,BatteryBeforePercent,BatteryAfterPercent,Score,Status,FailureReason
+1,Aman,1,Paltan Bazaar General Store,Rajpur,Medicines,5,21.92,43.83,100.00,56.17,56.55,SUCCESS,

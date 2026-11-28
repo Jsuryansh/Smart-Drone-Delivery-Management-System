@@ -1,0 +1,6 @@
+{
+  "sig": "e88deb41-376",
+  "results": [
+    {"id": 1, "status": "SUCCESS", "reason": "", "droneId": 1, "queued": 0, "start": 32.6020, "deliver": 52.5433, "distance": 21.9163}
+  ]
+}
